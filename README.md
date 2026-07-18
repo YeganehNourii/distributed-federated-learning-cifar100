@@ -144,4 +144,4 @@ Run the script changing, in the final line, 'csv_to_render.csv' with the name of
 
 ## Authors
 
-Developed with Giulio Titonel and Mostafa Kordi.
+Developed with Yeganeh Nouri , Giulio Titonel and Mostafa Kordi.
