@@ -1,0 +1,6 @@
+torch
+torchvision
+numpy
+matplotlib
+torch-optimizer
+tensorflow-addons==0.20   # only needed for LAMB
